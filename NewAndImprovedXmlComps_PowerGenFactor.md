@@ -2,6 +2,8 @@
 
 The stat multiplies the comp's power output as a whole, so on a building that consumes power, it scales the consumption the same way.
 
+Each building's stat value is cached for 250 ticks, so a change to it, such as linking or unlinking a facility, can take up to that long to show in the power output.
+
 You can set the stat like any other stat, e.g. in a building's `<statBases>`, but the most common use is a facility that boosts the generators it's linked to through its `statOffsets`:
 ```xml
 <ThingDef ParentName="BuildingBase">
