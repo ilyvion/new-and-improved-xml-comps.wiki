@@ -16,7 +16,7 @@ The `NewAndImprovedXmlComps.GravshipCooldownExtension` allows you to swap the co
 * `cooldownGlowColor` -- the glow color during cooldown.
 * `cooldownGlowRadius` -- the glow radius during cooldown.
 
-Once the cooldown is over, the glow goes back to normal. Neither field overrides a glow color or radius that has already been overridden by other means, such as the player's color picker.
+Once the cooldown is over, the glow goes back to normal. Neither field overrides a glow color or radius that has already been overridden by other means, such as the player's color picker, and a color or radius set that way is kept when the cooldown ends.
 
 ```xml
 <modExtensions>
