@@ -1,4 +1,4 @@
-The `NewAndImprovedXmlComps.CompProperties_EmbryoGestation` comp properties lets you change how long it takes a growth vat (`Building_GrowthVat`, from Biotech) to gestate a human embryo. It has one property, `embryoGestationTicks`, the number of ticks gestation takes. The default is the vanilla 9 days (540,000 ticks).
+The `NewAndImprovedXmlComps.CompProperties_EmbryoGestation` comp properties lets you change how long it takes a growth vat (`Building_GrowthVat`, from Biotech) to gestate a human embryo. It has one property, `embryoGestationTicks`, the number of ticks gestation takes, which must be greater than 0. The default is the vanilla 9 days (540,000 ticks).
 
 The custom time is used everywhere the game uses the gestation time: the vat's gestation progress (including how big the fetus is drawn inside it) and gizmos, and the description of the human embryo's "Insert in growth vat" gizmo. When the game picks the best available growth vat for an embryo, it prefers vats with shorter gestation times.
 
