@@ -15,4 +15,4 @@ Here's an example of a patch that makes the vanilla growth vat gestate embryos i
 </Operation>
 ```
 
-The same `<li>` can also go straight into the `<comps>` of your own growth vat `ThingDef`.
+The same `<li>` works in the `<comps>` of any growth vat `ThingDef` whose `thingClass` is `Building_GrowthVat`. Vanilla only treats its own `GrowthVat` def as a growth vat, though: other growth vat defs only work as growth vats when a mod's code makes the game use them as such.
